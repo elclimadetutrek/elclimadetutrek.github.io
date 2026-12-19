@@ -109,7 +109,16 @@ ul{margin:0;padding-left:20px;display:grid;gap:6px}
 
   <section class="box" style="border:2px solid var(--az)">
     <h2>Estado del pronóstico</h2>
-    <p style="margin:0">Faltan <strong>13 días</strong>. Los modelos todavía no llegan con confianza al 30 de diciembre, y al Año Nuevo y los primeros días de enero no llegan directamente. Por ahora esta página muestra <strong>qué pasó esos mismos días en los últimos 10 años</strong> y la primera tendencia de los modelos. Desde el 23/12, cuando falte una semana, empieza el pronóstico día por día con semáforo y certeza, y se actualiza cada 48 h.</p>
+    <p style="margin:0">Faltan <strong>11 días</strong>. Los modelos ya llegan al 30/12, al Año Nuevo y hasta el 2–3/1, pero con poca certeza (Meteoblue le da 25–40 % de previsibilidad). Por ahora la tendencia es <strong>buena</strong>: el frente lluvioso de la semana del 21 al 29 se iría justo antes de que arranque la misión y del 31 en adelante pinta seco y templado. El punto flojo es el <strong>miércoles 30</strong>, el día de subida, que puede quedar con restos del frente. Desde el 23/12 empieza el pronóstico día por día con semáforo y certeza.</p>
+  </section>
+
+  <section class="box">
+    <h2>Qué cambió desde la última actualización</h2>
+    <ul style="margin:0">
+      <li><strong>Mejora del 31/12 en adelante:</strong> Windguru (las 3 fuentes) y la corrida principal de ECMWF ven del 31 al 3/1 seco, con máximas de 15–23 °C. El 17/12 todavía no llegaban a esos días.</li>
+      <li><strong>El 30/12 sigue en duda:</strong> 73 % de los escenarios de ECMWF dan lluvia ese día (antes 65–69 %), y una corrida de GFS da 7 mm. Windguru y ECMWF principal lo ven casi seco.</li>
+      <li>Primera lectura de <strong>Windguru</strong> (Refugio Los Laguitos) y <strong>Meteoblue</strong>.</li>
+    </ul>
   </section>
 
   <section class="box">
@@ -131,14 +140,19 @@ ul{margin:0;padding-left:20px;display:grid;gap:6px}
   <section class="box">
     <h2>Primera tendencia de los modelos</h2>
     <div class="tw"><table>
-      <thead><tr><th>Fuente</th><th>28–30/12</th><th>31/12–1/1</th></tr></thead>
+      <thead><tr><th>Fuente</th><th>Mié 30/12</th><th>Jue 31/12</th><th>Vie 1/1</th><th>Sáb 2/1</th><th>Dom 3/1</th></tr></thead>
       <tbody>
-        <tr><td>ECMWF (51 escenarios)</td><td>65–69 % de probabilidad de lluvia, máximas de 13–14 °C (fresco)</td><td>Todavía no llega</td></tr>
-        <tr><td>ECMWF (corrida principal)</td><td>Frente el 29/12 (~17 mm) y el 30/12 casi seco, de 4 a 13 °C</td><td>Todavía no llega</td></tr>
-        <tr><td>GFS</td><td>Seco y caluroso, de 4 a 25 °C</td><td>31/12 seco o casi (0,6 mm), de 5 a 17 °C</td></tr>
+        <tr><td><strong>Windguru</strong> (mezcla, refugio)</td><td>Seco · 4 / 18 °C · ráfagas 24 km/h</td><td>Seco · 6 / 19 °C · 28 km/h</td><td>Seco · 6 / 19 °C · 28 km/h</td><td>Seco · 6 / 19 °C · 22 km/h</td><td>Seco · 10 / 23 °C · 22 km/h</td></tr>
+        <tr><td>Windguru · GFS</td><td>0,3 mm · 7 / 25 °C · calmo</td><td>Seco · 8 / 23 °C</td><td>Seco · 9 / 26 °C</td><td>Seco · 10 / 29 °C</td><td>Seco · 10 / 28 °C</td></tr>
+        <tr><td>Windguru · ECMWF</td><td>Seco · ráfagas 35 km/h</td><td>Seco · 39 km/h</td><td>Seco · 43 km/h</td><td>Seco · 35 km/h</td><td>Todavía no llega</td></tr>
+        <tr><td>ECMWF (corrida principal)</td><td>0,2 mm · 2 / 14 °C · 45 km/h</td><td>Seco · 5 / 17 °C · 50 km/h</td><td>0,2 mm · 3 / 14 °C · 50 km/h</td><td>Mucho sol</td><td>Todavía no llega</td></tr>
+        <tr><td>GFS (otra corrida)</td><td>7 mm · 1 / 7 °C · 45 km/h</td><td>2 mm · 3 / 8 °C · 41 km/h</td><td>Seco · 4 / 17 °C</td><td>Seco · 2 / 18 °C</td><td>0,3 mm · 3 / 17 °C</td></tr>
+        <tr><td><strong>ECMWF (51 escenarios)</strong> · prob. de lluvia</td><td><strong>73 %</strong> (mediana 6 mm)</td><td><strong>53 %</strong></td><td><strong>43 %</strong></td><td><strong>31 %</strong></td><td>Todavía no llega</td></tr>
+        <tr><td><strong>Meteoblue</strong> · El Bolsón (valle)</td><td>12 / 24 °C · 20 % · previsibilidad 25 %</td><td>12 / 27 °C · 15 % · 40 %</td><td>14 / 28 °C · 15 % · 35 %</td><td colspan="2">Todavía no llega</td></tr>
+        <tr><td>Meteoblue · Cerro Hielo Azul (alta montaña)</td><td>2 / 11 °C · 30 %</td><td>2 / 13 °C · 20 %</td><td>4 / 15 °C · 20 %</td><td colspan="2">Todavía no llega</td></tr>
       </tbody>
     </table></div>
-    <p class="foot" style="margin:10px 0 0">Los modelos no coinciden: ECMWF ve un frente con lluvia justo antes del 30 y GFS ve buen tiempo. A esta distancia no hay que decidir nada con esto. Sirve para seguirlo.</p>
+    <p class="foot" style="margin:10px 0 0">El refugio (1.085 m) queda entre el valle de El Bolsón y el Hielo Azul: esperar mínimas de 3–8 °C y máximas de 15–22 °C. Lo que coincide: <strong>del 31 en adelante mejora</strong> y el 1–2/1 son los días con menos chance de lluvia. Lo que no coincide: el <strong>30/12</strong>, que va de seco (Windguru) a lluvioso y fresco (una corrida de GFS y 3 de cada 4 escenarios de ECMWF). El viento de ECMWF (45–50 km/h en las tardes) es más fuerte que el de Windguru: planificar caminatas a la mañana. A 11 días no hay que decidir nada con esto, pero la tendencia es buena.</p>
   </section>
 
   <section class="box">
@@ -168,10 +182,10 @@ ul{margin:0;padding-left:20px;display:grid;gap:6px}
 
   <section class="box">
     <h2>Fuentes</h2>
-    <p style="margin:0">Fuentes: reanálisis histórico ERA5 2016–2025 (Open-Meteo, punto Refugio Los Laguitos), ECMWF (corrida principal y 51 escenarios del conjunto) y GFS. Las tarifas son de EpuyénAventura / Guía Patagonia Andina. Desde el 23/12 se suman Windguru (Refugio Los Laguitos), Meteoblue y la verificación de las últimas 2 semanas.</p>
+    <p style="margin:0">Fuentes: reanálisis histórico ERA5 2016–2025 (Open-Meteo, punto Refugio Los Laguitos), ECMWF (corrida principal y 51 escenarios del conjunto) y GFS. Las tarifas son de EpuyénAventura / Guía Patagonia Andina. Tendencia: Windguru (Refugio Los Laguitos: mezcla, GFS 13 km e IFS-HRES 9 km), Meteoblue (El Bolsón y Cerro Hielo Azul, tendencia de 14 días), ECMWF y GFS vía Open-Meteo, y los 51 escenarios del conjunto ECMWF. Desde el 23/12 se suma la verificación de las últimas 2 semanas. Sin novedades oficiales de cierres ni cambios de tarifas del ANPRALE al 19/12.</p>
   </section>
 
-  <p class="foot">Actualizado jue 17/12 a las 7 h (faltan 13 días). Se actualiza cada 48 h hasta el 4/1.</p>
+  <p class="foot">Actualizado sáb 19/12 a las 9:45 h (faltan 11 días). Se actualiza cada 48 h hasta el 4/1.</p>
 </main>
 </body>
 </html>
